@@ -13,6 +13,8 @@ The app uses:
 
 ## Quick Start
 
+If `python` is already installed and available in PowerShell:
+
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
@@ -21,6 +23,41 @@ python main.py
 ```
 
 `python main.py` opens the Windows form.
+
+## Install Python On Windows
+
+If PowerShell says `Python was not found`, install Python globally:
+
+1. Go to [python.org/downloads/windows](https://www.python.org/downloads/windows/).
+2. Download the latest `Windows installer 64-bit`.
+3. Run the installer.
+4. On the first installer screen, check `Add python.exe to PATH`.
+5. Click `Install Now`.
+6. Close and reopen VS Code or PowerShell.
+7. Test the install:
+
+```powershell
+python --version
+pip --version
+```
+
+If Windows still opens the Microsoft Store instead of Python:
+
+1. Open Windows `Settings`.
+2. Go to `Apps`.
+3. Go to `Advanced app settings`.
+4. Open `App execution aliases`.
+5. Turn off `python.exe` and `python3.exe`.
+6. Close and reopen VS Code or PowerShell.
+
+Then run the quick start commands again.
+
+If PowerShell blocks virtual environment activation, run:
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.\.venv\Scripts\Activate.ps1
+```
 
 You can also run a report from the command line:
 
