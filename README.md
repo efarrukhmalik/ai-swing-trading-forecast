@@ -66,6 +66,69 @@ python main.py --symbol SPY --model chronos
 python main.py --symbol AAPL --model timegpt
 ```
 
+## Sample Yahoo Symbols
+
+Use these examples in the form's `Yahoo Symbol` field.
+
+Stocks and ETFs:
+
+```text
+SPY    S&P 500 ETF
+QQQ    Nasdaq 100 ETF
+AAPL   Apple
+MSFT   Microsoft
+NVDA   Nvidia
+TSLA   Tesla
+AMZN   Amazon
+META   Meta
+IWM    Russell 2000 ETF
+DIA    Dow Jones ETF
+```
+
+Futures:
+
+```text
+ES=F   S&P 500 E-mini futures
+NQ=F   Nasdaq 100 E-mini futures
+YM=F   Dow futures
+RTY=F  Russell 2000 futures
+```
+
+Commodities:
+
+```text
+GC=F   Gold futures
+SI=F   Silver futures
+CL=F   Crude oil futures
+NG=F   Natural gas futures
+HG=F   Copper futures
+ZC=F   Corn futures
+ZS=F   Soybean futures
+ZW=F   Wheat futures
+```
+
+Forex:
+
+```text
+EURUSD=X   Euro / US dollar
+GBPUSD=X   British pound / US dollar
+USDJPY=X   US dollar / Japanese yen
+AUDUSD=X   Australian dollar / US dollar
+USDCAD=X   US dollar / Canadian dollar
+USDCHF=X   US dollar / Swiss franc
+```
+
+Crypto:
+
+```text
+BTC-USD   Bitcoin
+ETH-USD   Ethereum
+SOL-USD   Solana
+XRP-USD   XRP
+ADA-USD   Cardano
+DOGE-USD  Dogecoin
+```
+
 ## TimeGPT
 
 TimeGPT requires a Nixtla API key. You can paste the key into the form for a single run, or set it in PowerShell:
